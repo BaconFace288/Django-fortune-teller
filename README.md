@@ -1,0 +1,1 @@
+# Django-fortune-teller
